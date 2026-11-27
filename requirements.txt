@@ -1,0 +1,17 @@
+torch>=2.0.0
+torchvision>=0.15.0
+diffusers==0.27.2
+transformers>=4.38.0
+huggingface-hub>=0.20.0
+accelerate>=0.27.0
+compressai>=1.2.4
+vector-quantize-pytorch>=1.14.0
+einops>=0.7.0
+numpy>=1.24.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+tqdm>=4.65.0
+lpips>=0.1.4
+pytorch-msssim>=1.0.0
+piq>=0.8.0
+packaging>=23.0
